@@ -1,0 +1,6 @@
+{
+  "name": "JEEFlow",
+  "description": "The premium, minimalist, and smart study companion for JEE aspirants. Streamline tasks, kill backlog, track focus sessions, and master subjects without burnout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
